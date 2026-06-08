@@ -1,0 +1,18 @@
+- imported playwright to use chromium
+
+- created function that:
+    - launch chromium with UI
+    - create a new browser session
+    - opens new tab/page
+
+    - goes to emmas public page and takes a screenshot
+    - stores the screenshot in emma-test.png
+    - closes browser
+
+- created an arrow function to catch errors and exit code
+
+- Right now I'm working on the robot check. For now, I'm going to have a manual step that lets the UI pop up for the
+    users for them to sign in and authenticate. This should allow them in result - see the public solicitation page.
+
+- Opens up public solicitation page and waits for user to do robot check. It will close after x seconds, or wait for text selectors to
+    be found from the page after the robot check.
